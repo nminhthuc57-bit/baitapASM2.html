@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý ghi chú cá nhân</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📒 Quản lý ghi chú cá nhân</h1>
+
+        <p>Chào mừng bạn đến với ứng dụng của tôi!</p>
+
+        <h3>Thêm ghi chú mới</h3>
+
+        <input type="text" id="title"
+        placeholder="Nhập tiêu đề ghi chú">
+
+        <textarea id="content"
+        placeholder="Nhập nội dung ghi chú"></textarea>
+
+        <button onclick="addNote()">Thêm ghi chú</button>
+
+        <h3>Danh sách ghi chú</h3>
+
+        <input type="text" id="search"
+        placeholder="Tìm kiếm ghi chú..."
+        oninput="showNotes()">
+
+        <div id="notes"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
